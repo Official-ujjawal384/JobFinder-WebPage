@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            /* position: absolute; */
+        }
+                html,body{
+    width: 1300px;
+    min-width: 1200px;
+    margin: 0 auto;
+    overflow-x:auto;
+}
+
+        .navbar {
+            height: 100px;
+            width: 100%;
+            background-color: white;
+            position: fixed;
+            list-style: none;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100%;
+            background-color: blue;
+            display: flex;
+        }
+
+        .box {
+            height: 100vh;
+            width: 50%;
+            background-color: white;
+        }
+
+        .box2 {
+            height: 100vh;
+            width: 50%;
+            background-color: white;
+            /* display: flex; */
+        }
+
+        .li {
+            padding-left: 55%;
+            padding-top: 40px;
+        }
+
+        .li a {
+            padding-left: 50px;
+            font-size: 22px;
+            text-decoration: none;
+            font-weight: 550;
+
+        }
+
+        .li a:hover {
+            color: red;
+        }
+
+        .h1 {
+            color: rgb(9, 9, 9);
+            font-size: 80px;
+            padding-top: 130px;
+            padding-left: 150px;
+        }
+
+        .h3 {
+            padding-left: 160px;
+            font-size: 30px;
+            font-weight: 400;
+        }
+
+        .help {
+            height: 400px;
+            width: 75%;
+            background-color: white;
+            margin-left: 150px;
+            margin-top: 20px;
+        }
+
+        #mass {
+            font-size: 23px;
+            padding-left: 10px;
+        }
+
+        #inp {
+            margin-left: 10px;
+            font-size: 30px;
+            margin-top: 5px;
+            padding-left: 45px;
+            border-radius: 8px;
+            border: 2px solid pink;
+        }
+
+        .Massage {
+            height: 90px;
+            margin-left: 10px;
+            font-size: 30px;
+            margin-top: 5px;
+            padding-left: 45px;
+            border-radius: 8px;
+            border: 2px solid pink;
+        }
+
+        .subnitBtn {
+            height: 53px;
+            width: 35%;
+            margin-left: 10px;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: 500;
+            border-radius: 10px;
+            border: 2px solid blue;
+            background-color: blue;
+            color: white;
+        }
+
+        /* part 2 */
+
+
+
+        .send {
+            height: 500px;
+            width: 500px;
+            background-color: white;
+            margin-top: 180px;
+            margin-left: 100px;
+            /* display: flex; */
+
+        }
+
+        .INFO {
+            font-size: 30px;
+            color: black;
+            padding-top: 10px;
+            padding-left: 20px;
+        }
+
+        .call {
+            height: 57px;
+            width: 100%;
+            background-color: white;
+            display: flex;
+        }
+
+        .fa-phone {
+            font-size: 27px;
+            padding-top: 30px;
+            padding-left: 20px;
+            color: blue;
+
+
+        }
+
+        .fa-location-dot {
+            font-size: 27px;
+            padding-top: 30px;
+            padding-left: 20px;
+            color: blue;
+        }
+
+        .p {
+            font-size: 23px;
+            padding-top: 30px;
+
+        }
+
+        .getin {
+            padding-top: 58px;
+            padding-left: 30px;
+            font-size: 25px;
+            font-weight: 600;
+        }
+
+        .Lorem {
+            padding-left: 33px;
+            padding-top: 15px;
+            font-size: 20px;
+        }
+
+        .sendmail {
+            height: 50px;
+            width: 40%;
+            margin-left: 30px;
+            margin-top: 25px;
+            font-size: 20px;
+            border-radius: 10px;
+            color: white;
+            background-color: blue;
+            border: 2px solid blue;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <nav class="navbar">
+            <li class="li">
+                <a href="home.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+                <a href="#">FAQ</a>
+
+            </li>
+        </nav>
+        <div class="box">ugiy
+            <h1 class="h1">Contact</h1>
+            <h2 class="h3">Get in touch</h3>
+
+                <div class="help">
+                    <label for="name" id="mass">Name</label> <br>
+                    <input type="text" name="name" id="inp"><br><br>
+                    <label for="name" id="mass">Email</label> <br>
+                    <input type="text" name="name" id="inp"><br><br>
+                    <label for="name" id="mass">Massage</label> <br>
+                    <input type="text" class="Massage"> <br>
+
+                    <button type="submit" class="subnitBtn">SUBMIT</button>
+                </div>
+        </div>
+        <div class="box2">
+            <div class="send">
+                <h1 class="INFO">CONTACT INFO</h1>
+                <div class="call">
+                    <i class="fa-solid fa-phone"></i>&nbsp; &nbsp;
+                    <p class="p">+1234 567 890</p><br>
+                </div>
+                <div class="call">
+                    <i class="fa-solid fa-location-dot"></i>&nbsp; &nbsp;
+                    <p class="p">123 Main Street,<br>Anytwon,India</p><br>
+                </div>
+
+                <p class="getin">Get in touch</p>
+                <p class="Lorem">Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit,<br> sed do eiusmod.</p>
+                <button type="send" class="sendmail">SEND MAIL</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobd</title>
+        <!-- <meat name="viewport" content="width=1200,initial-scale=1.0"></meat> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            /* background-color: pink; */
+        }
+        html,body{
+    width: 1400px;
+    min-width: 1200px;
+    /* margin: 0 auto; */
+    overflow-x:auto;
+}
+        .contant {
+            height: 90vh;
+            width: 90%;
+            background-color: white;
+            margin-top: 30px;
+            margin-left: 80px;
+            border-radius: 10px;
+            position: fixed;
+            /* color: black; */
+            border: 3px solid rgb(212, 199, 199);
+        }
+
+        .navbar {
+            height: 90px;
+            width: 100%;
+            display: flex;
+            background-color: blue;
+            border-radius: 10px 10px 0px 0px;
+        }
+
+        .fa-briefcase {
+            font-size: 50px;
+            padding-left: 80px;
+            padding-top: 25px;
+            color: white;
+        }
+        .li{
+            padding-left: 300px;
+            padding-top: 35px;
+            list-style: none;
+        }
+        .li a{
+            color: white;
+            padding-left: 50px;
+            font-size: 27px;
+            text-decoration: none;
+        }
+         .li a:hover{
+            color:yellow;
+            /* font-weight: 600; */
+             /* transform: scale(1.1); */
+         }
+        .log{
+            height: 50px;
+            width: 8%;
+            font-size: 25px;
+            font-weight: 600;
+            border-radius: 10px;
+            border: 2px solid blue;
+            background-color: white;
+            margin-top: 25px;
+            margin-left: 300px;
+            
+        }
+        .latest{
+            color: black;
+            padding-left: 30%;
+            font-size: 50px;
+            padding-top: 40px;
+        }
+        .aplybox{
+            height: 475px;
+            width: 100%;
+            background-color: white;
+            border-radius: 0 0 10px 10px;
+            position: absolute;
+        }
+        .aplynow{
+            height: 90px;
+            width: 60%;
+            background-color:white;
+            margin-top: 55px;
+            margin-left: 23%;
+            border-radius: 10px;
+            display: flex;
+            border: 2px solid pink;
+         
+            /* border: 2px solid plum; */
+        }
+        .imgs{
+            height: 65px;
+            width: 100px;
+            margin-top: 10px;
+            margin-left: 10px;
+            border-radius: 10px;
+           
+            border: 2px solid pink;
+        }
+        .btnaply{
+            height:75px;
+            width: 400px;
+            background-color: white;
+            margin-left: 2%;
+            margin-top: 8px;
+        }
+         .btnaply2{
+            height:75px;
+            width: 200px;
+            background-color: white;
+            margin-left: 10%;
+            margin-top: 8px;
+        }
+        .Frontend{
+            /* color: white; */
+            padding-top: 6px;
+        }
+        .applynow{
+            height: 45px;
+            width: 130px;
+            margin-top: 15px;
+            margin-left: 40px;
+            font-size: 20px;
+            font-weight: 600;
+            border-radius: 10px;
+            border: 2px solid blue;
+            color: white;
+            background-color: blue;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contant">
+        <nav class="navbar">
+            <i class="fa-solid fa-briefcase"></i>
+            <li class="li">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </li>
+            <button class="log">Login</button>
+        </nav>
+        <h1 class="latest">Latest Job Openings</h1>
+        <div class="aplybox">
+            <div class="aplynow">
+                         <img  src="google.jpg" class="imgs">
+          
+                <div class="btnaply">
+                          <h1 class="Frontend">Frontend devloper</h1>
+                          <p class="Frontend">Google . Banglore,India<p>
+                </div>
+                <div class="btnaply2">
+                    <button class="applynow">Apply Now</button>
+                </div>
+       
+            </div>
+            <div class="aplynow">
+                 <img  src="microsoft.jpg" class="imgs">
+          
+                <div class="btnaply">
+                          <h1 class="Frontend">Backend Engineer</h1>
+                          <p class="Frontend">Microsoft . Hyderabad,India<p>
+                </div>
+                <div class="btnaply2">
+                    <button class="applynow">Apply Now</button>
+                </div>
+            </div>
+            <div class="aplynow">
+                 <img  src="amozan.jpg" class="imgs">
+          
+                <div class="btnaply">
+                          <h1 class="Frontend">UI/UX Desingner</h1>
+                          <p class="Frontend">Amazon . Gurgaon,India<p>
+                </div>
+                <div class="btnaply2">
+                    <button class="applynow">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

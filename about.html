@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <!-- <meat name="viewport" content="width=1200,initial-scale=1.0"></meat> -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        html,
+        body {
+            width: 1400px;
+            min-width: 1200px;
+            margin: 0 auto;
+            overflow-x: auto;
+        }
+
+
+        .aboutpage {
+            height: 100vh;
+            width: 100%;
+            background-color: white;
+            position: fixed;
+            /* display: flex; */
+        }
+
+        .navbarabout {
+            height: 100px;
+            width: 100%;
+            background-color: white;
+            display: flex;
+        }
+
+        .fa-solid {
+            font-size: 40px;
+            padding-top: 30px;
+            padding-left: 100px;
+            color: blue;
+
+        }
+
+        .job {
+            font-size: 35px;
+            padding-top: 35px;
+        }
+
+        .lis {
+            padding-left: 550px;
+            padding-top: 35px;
+            list-style: none;
+        }
+
+        .lis a {
+            color: black;
+            padding-left: 50px;
+            font-size: 25px;
+            text-decoration: none;
+            opacity: 0.9;
+
+        }
+
+        .lis a:hover {
+            opacity: 1;
+            color: royalblue;
+        }
+
+        .JobFinder {
+            font-size: 60px;
+            padding-left: 100px;
+            padding-top: 90px;
+        }
+
+        .jobtitle {
+            font-size: 23px;
+            padding-left: 100px;
+            padding-top: 20px;
+
+        }
+
+        .emply {
+            height: 100vh;
+            width: 100%;
+            /* background-color: black; */
+            /* margin-left: 830px; */
+            margin-top: 10px;
+            display: flex;
+        }
+
+        .sec {
+            height: 100vh;
+            width: 50%;
+            background-color: white;
+        }
+
+        .sec2 {
+            height: 100vh;
+            width: 50%;
+            background-color: white;
+        }
+
+        .key {
+            padding-top: 20px;
+            padding-left: 100px;
+        }
+
+        .filters {
+            height: 40px;
+            width: 100%;
+            background-color: white;
+            display: flex;
+        }
+
+        .discription {
+            padding-top: 30px;
+            padding-left: 10px;
+            font-weight: 500;
+        }
+
+        .fa-circle-check {
+            font-size: 25px;
+            color: blue;
+        }
+
+        .larnmore {
+            height: 55px;
+            width: 150px;
+            margin-top: 50px;
+            margin-left: 100px;
+            font-size: 20px;
+            font-weight: 600;
+            border-radius: 10px;
+            border: 2px solid blue;
+            background-color: blue;
+            color: white;
+        }
+
+        .worker {
+            margin-top: 40px;
+            margin-left: 70px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="aboutpage">
+        <nav class="navbarabout">
+            <i class="fa-solid fa-briefcase"></i>
+            <h1 class="job">JobFinder</h1>
+            <li class="lis">
+                <a href="home.html">Home</a>
+                <a href="#">Jobs</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </li>
+        </nav>
+
+
+        <div class="emply">
+            <div class="sec">
+                <h1 class="JobFinder">About JobFinder</h1>
+
+                <p class="jobtitle">JobFinder is a simple platform designed for<br>students and freshers to find
+                    internship
+                    and<br> job opportunities
+                    easily. Our mission is to <br>connect talented people with the right<br> companies.</p>
+                <h1 class="key">Key Features</h1>
+                <div class="filters">
+                    <i class="fa-solid fa-circle-check icon"></i>
+                    <h2 class="discription">Easy job search with filter</h2>
+                </div>
+                <div class="filters">
+                    <i class="fa-solid fa-circle-check icon"></i>
+                    <h2 class="discription">Internship & fresher-friendly opportunities</h2>
+                </div>
+                <div class="filters">
+                    <i class="fa-solid fa-circle-check icon"></i>
+                    <h2 class="discription">Responsive and modern design</h2>
+                </div>
+                <button class="larnmore">Learn More</button>
+
+            </div>
+            <div class="sec2">
+                <img src="emply.jpg" class="worker">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

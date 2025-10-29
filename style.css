@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+
+}
+html,body{
+    width: 1450px;
+    min-width: 1200px;
+    margin: 0 auto;
+    overflow-x:auto;
+}
+
+.home {
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+
+
+
+}
+
+.about {
+    height: 100vh;
+    width: 50%;
+    /* background-color: blue; */
+    /* display: flex; */
+
+}
+
+.navbar {
+    display: flex;
+    margin: 40px;
+    font-size: 25px;
+    margin-left: 60px;
+    gap: 5px;
+    color: black;
+}
+
+.fa-solid {
+    font-size: 40px;
+    color: #007BFF;
+    font-weight: 600;
+}
+
+.about2 {
+    height: 100vh;
+    width: 50%;
+    background-color: white;
+}
+
+.h1 {
+    padding-top: 95px;
+    padding-left: 65px;
+    font-size: 100px;
+    color: black;
+}
+
+.p {
+    padding-left: 65px;
+    font-size: 35px;
+    color: black;
+}
+
+.searhsection {
+    height: 100px;
+    width: 70%;
+    /* background-color: red; */
+    margin-left: 4%;
+    margin-top: 20px;
+    position: relative;
+
+}
+
+.jobtitle {
+    height: 60px;
+    width: 35%;
+    border-radius: 6px;
+    border-right: 1px solid #ccc;
+    font-size: 28px;
+    padding-left: 25px;
+
+}
+
+.searchBtn {
+    height: 66px;
+    width: 17%;
+    border-radius: 10px;
+    border-right: 1px solid blue;
+    background-color: blue;
+    color: white;
+
+}
+
+.searchBtn h1 {
+    font-weight: 100;
+    font-size: 25px;
+}
+
+.foter1 {
+    height: 60px;
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 188px;
+
+}
+
+.li {
+    font-size: 23px;
+    list-style: none;
+    padding-top: 15px;
+    padding-left: 40px;
+
+
+
+}
+
+.li a {
+    padding-left: 35px;
+    text-decoration: none;
+    /* padding-top: 100px; */
+    color: black;
+
+}
+.li a:hover{
+    color:#007BFF;
+
+}
+
+.navbar2 {
+    display: flex;
+}
+
+.li2 {
+    font-size: 23px;
+    list-style: none;
+    padding-top: 15px;
+    margin-top: 40px;
+    font-size: 26px;
+    /* padding-left: 0px; */
+    
+}
+
+.li2 a {
+    padding-left: 55px;
+    text-decoration: none;
+    /* padding-top: 100px; */
+    color: black;
+    font-weight: 600;
+}
+.li2 a:hover{
+    color: red;
+}
+
+.login {
+
+    height: 40px;
+    width: 80px;
+    margin-top: 47px;
+    margin-left: 45px;
+    border-radius: 10px;
+    border: 2px solid burlywood;
+    /* font-size: 30px; */
+       font-size: 20px;
+}
+
+/* .loginp {
+    font-size: 20px;
+} */
+
+.imgmodel {
+    margin-left: 100px;
+}
+
+.foter2 {
+    height: 30px;
+    width: 100%;
+    background-color: blue;
+}
+
+.fa-brands {
+    font-size: 30px;
+    padding-left: 20px;
+    margin-top: 50px;
+    color: rgb(68, 69, 72);
+}
+.fa-brands:hover{
+    color:blue;
+  
+}
+
+
+/* aboutsection */
+
+
+
+
+
